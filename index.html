@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DIRECTIONS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Topbar / Navbar -->
+  <header class="topbar">
+    <div class="container">
+      <div class="nav-left">
+        <a href="index.html" class="nav-link" data-en="Home" data-ar="الرئيسية">Home</a>
+        <a href="about.html" class="nav-link" data-en="About" data-ar="من نحن">About</a>
+        <a href="services.html" class="nav-link" data-en="Services" data-ar="الخدمات">Services</a>
+        <a href="sustainability.html" class="nav-link" data-en="Sustainability" data-ar="الاستدامة">Sustainability</a>
+        <a href="contact.html" class="nav-link" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+      </div>
+      <div class="nav-right">
+        <div class="logo">DIRECTIONS</div>
+        <div class="lang">
+          <button id="enBtnTop" class="lang-btn active">EN</button>
+          <button id="arBtnTop" class="lang-btn">AR</button>
+        </div>
+        <button id="menuToggle" class="menu-toggle" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Video -->
+<section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="hero.jpg">
+      <source src="hero.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1 data-en="Solutions that make valuable outcomes" data-ar="حلول تحقق نتائج قيّمة"></h1>
+      <p class="lead" data-en="We leverage identity and expertise to deliver impact. At Directions, we develop innovative consulting solutions tailored to the Saudi market's requirements and cultural values."
+         data-ar="نستفيد من الهوية والخبرة لتحقيق الأثر."></p>
+      <div class="hero-actions">
+        <a class="btn primary" href="contact.html" data-en="Contact Us" data-ar="اتصل بنا">Contact Us</a>
+        <a class="btn ghost" href="services.html" data-en="What we offer" data-ar="خدماتنا">What we offer</a>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Focus Areas / Tabs -->
+  <section class="section">
+    <div class="container">
+      <h2 data-en="Our Focus Areas" data-ar="مجالات تركيزنا"></h2>
+      <div class="pillars">
+        <div class="pillars-left">
+          <ul class="pillar-list">
+            <li><button class="pillar-btn active" data-target="p1" data-en="Strategy" data-ar="الاستراتيجية"></button></li>
+            <li><button class="pillar-btn" data-target="p2" data-en="Impact" data-ar="الأثر"></button></li>
+            <li><button class="pillar-btn" data-target="p3" data-en="Energy" data-ar="الطاقة"></button></li>
+          </ul>
+        </div>
+        <div class="pillars-right">
+          <div id="p1" class="pillar-panel active" data-en="Strategic development for Saudi transformation." data-ar="تطوير استراتيجيات للتحول في المملكة."></div>
+          <div id="p2" class="pillar-panel" data-en="Impact analysis and valuation." data-ar="تحليل وتقييم الأثر."></div>
+          <div id="p3" class="pillar-panel" data-en="Supporting the energy transition." data-ar="دعم التحول في مجال الطاقة."></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners Marquee -->
+  <section class="section">
+    <div class="container">
+      <h2 data-en="Our Partners" data-ar="شركاؤنا"></h2>
+      <div class="partners-marquee" aria-hidden="false">
+        <div class="track">
+          <img src="p1.png" alt="p1" />
+          <img src="p2.png" alt="p2" />
+          <img src="p3.png" alt="p3" />
+          <img src="p4.png" alt="p4" />
+          <img src="p1.png" alt="p1" />
+          <img src="p2.png" alt="p2" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">© 2025 DIRECTIONS</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
